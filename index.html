@@ -163,7 +163,7 @@
         }
 
         .siparis-btn {
-            display: block;
+            display: none;
             background-color: #1a1a1a;
             color: white;
             font-family: sans-serif;
@@ -252,7 +252,51 @@
             color: #555;
         }
 
+        @media(min-width:1001px) {
+            .siparis-btn {
+                display: block;
+            }
+
+            .hero-btn {
+                padding: 14px 40px;
+            }
+        }
+
+        /* -- tablet görünümü --  */
+
+        @media(max-width:1000px) {
+            nav ul {
+                gap: 15px;
+            }
+
+            .menu {
+                flex-wrap: wrap;
+            }
+
+            .yemek-karti {
+                width: 45%;
+                flex: none;
+            }
+
+            .hakkimizda {
+                flex-direction: column;
+            }
+
+            .hakkimizda-fotograf {
+                width: 100%;
+            }
+
+            .footer-ust {
+                flex-wrap: wrap;
+            }
+
+            .footer-kolon {
+                width: 45%;
+            }
+        }
+
         /* -- mobil görnünüm -- */
+
         @media(max-width:600px) {
             .duyuru {
                 display: none;
@@ -285,6 +329,10 @@
                 flex-direction: column;
             }
 
+            .yemek-karti {
+                width: 100%;
+            }
+
             .hakkimizda {
                 flex-direction: column;
             }
@@ -296,41 +344,10 @@
             .footer-alt {
                 flex-direction: column;
             }
-        }
-
-        /* -- tablet görünümü --  */
-
-        @media(max-width:1000px) {
-            nav ul {
-                gap: 15px;
-            }
-
-            .menu {
-                flex-wrap: wrap;
-            }
-
-            .yemek-karti {
-                width: 40%;
-            }
-
-            .hakkimizda {
-                flex-direction: column;
-            }
-
-            .hakkimizda-fotograf {
-                width: 100%;
-            }
-
-            .footer-ust {
-                flex-wrap: wrap;
-            }
 
             .footer-kolon {
-                width: 45%;
+                width: 100%;
             }
-
-
-
         }
     </style>
 </head>
